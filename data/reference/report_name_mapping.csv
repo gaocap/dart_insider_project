@@ -1,0 +1,20 @@
+raw_report_name,filing_group,include_flag,report_nm_eng,filter_reason
+주식등의대량보유상황보고서(일반),major_holding,yes,"Significant Holdings Report (General, 5% rule)",exact translation match
+임원ㆍ주요주주특정증권등소유상황보고서,insider_ownership,yes,Executive/Major-Shareholder Specific Securities Ownership Report,exact translation match
+의결권대리행사권유참고서류,other_equity_disclosure,no,,no insider keyword
+[기재정정]의결권대리행사권유참고서류,other_equity_disclosure,no,,no insider keyword
+주식등의대량보유상황보고서(약식),major_holding,yes,"Significant Holdings Report (Short form, 5% rule)",exact translation match
+임원ㆍ주요주주특정증권등거래계획철회보고서,other_insider_related,yes,,keyword hit: 임원ㆍ주요주주
+[기재정정]주식등의대량보유상황보고서(일반),major_holding,yes,"Significant Holdings Report (General, 5% rule)",exact translation match
+[기재정정]임원ㆍ주요주주특정증권등소유상황보고서,insider_ownership,yes,Executive/Major-Shareholder Specific Securities Ownership Report,exact translation match
+임원ㆍ주요주주특정증권등거래계획보고서,trading_plan,yes,Executive/Major-Shareholder Trading Plan Report,exact translation match
+[기재정정]주식등의대량보유상황보고서(약식),major_holding,yes,"Significant Holdings Report (Short form, 5% rule)",exact translation match
+공개매수결과보고서,other_equity_disclosure,no,,no insider keyword
+[첨부정정]의결권대리행사권유참고서류,other_equity_disclosure,no,,no insider keyword
+공개매수설명서,other_equity_disclosure,no,,no insider keyword
+공개매수신고서,other_equity_disclosure,no,,no insider keyword
+[첨부정정]공개매수신고서,other_equity_disclosure,no,,no insider keyword
+[기재정정]공개매수설명서,other_equity_disclosure,no,,no insider keyword
+[기재정정]공개매수신고서,other_equity_disclosure,no,,no insider keyword
+[기재정정]임원ㆍ주요주주특정증권등거래계획보고서,trading_plan,yes,Executive/Major-Shareholder Trading Plan Report,exact translation match
+공개매수에관한의견표명서,other_equity_disclosure,no,,no insider keyword

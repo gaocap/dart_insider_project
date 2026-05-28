@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/
+data/merged/
+logs/
+*.zip
+.dart_key
